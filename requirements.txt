@@ -1,10 +1,10 @@
-aiohttp==3.11.16
+aiohttp==3.13.3
 aiohttp-socks==0.10.1
 aiohttp-xmlrpc==1.5.0
 async-timeout==5.0.1
 attrs==25.3.0
 chardet==5.2.0
-filelock==3.18.0
+filelock==3.20.3
 humanfriendly==10.0
 idna==3.10
 importlib_metadata==8.6.1
@@ -12,5 +12,5 @@ lxml==5.3.2
 multidict==6.1.0
 packaging==24.2
 pyparsing==3.2.3
-setuptools==78.1.0
+setuptools==78.1.1
 yarl==1.19.0
